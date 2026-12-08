@@ -1,0 +1,488 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ECEFF4;
+    color: #2E3440;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 15px;
+}
+
+.header {
+    background-color: #2E3440;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 0;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.linksNavbar {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.linksNavbar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.linksNavbar a.btnNavbar {
+    color: #5E81AC;
+    padding: 6px 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 15px;
+}
+
+.hero h1 {
+    color: #5E81AC;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.subtitulo {
+    color: #5E81AC;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+.texto-gris {
+    color: #4C566A;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.hero-botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    border: 1px solid #5E81AC;
+    display: inline-block;
+}
+
+.btn-primary {
+    background-color: #5E81AC;
+    color: white;
+}
+
+.btn-secondary {
+    background-color: white;
+    color: #5E81AC;
+}
+
+.btnReserva {
+    width: 100%;
+    margin-top: 10px;
+}
+
+.grande {
+    padding: 12px 28px;
+    font-size: 16px;
+}
+
+.stats-section {
+    background-color: #5E81AC;
+    color: white;
+    padding: 25px 0;
+}
+
+.statsGrid {
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.statCard b {
+    display: block;
+    font-size: 24px;
+}
+
+.statCard span {
+    font-size: 13px;
+    color: #f2f2f2;
+}
+
+.section {
+    padding: 40px 0;
+}
+
+.bg-gris {
+    background-color: #f2f2f2;
+}
+
+.encabezadoSeccionCentro {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.encabezadoSeccionCentro h2 {
+    color: #5E81AC;
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+.cards-servicios {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.servicioCard {
+    flex: 1;
+    min-width: 200px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+}
+
+.servicioCard h3 {
+    color: #5E81AC;
+    margin-bottom: 8px;
+}
+
+.servicioCard ul {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0;
+    color: #4C566A;
+    font-size: 13px;
+}
+
+.precioServicio {
+    background-color: #5E81AC;
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 13px;
+    display: inline-block;
+}
+
+.pasos-section {
+    display: flex;
+    gap: 30px;
+}
+
+.pasosTexto, .stepsList {
+    flex: 1;
+}
+
+.pasoCard {
+    display: flex;
+    gap: 15px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+.pasoNumero {
+    width: 35px;
+    height: 35px;
+    background-color: #5E81AC;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+.formContainer {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.campoForm {
+    margin-bottom: 12px;
+}
+
+.campoForm label {
+    font-size: 13px;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 4px;
+}
+
+.campoForm input, .campoForm select {
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+.fila-doble {
+    display: flex;
+    gap: 10px;
+}
+
+.fila-doble .campoForm {
+    flex: 1;
+}
+
+.tablaHorarios {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+    text-align: center;
+}
+
+th {
+    background-color: #5E81AC;
+    color: white;
+}
+
+.badge-estado {
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge-estado.abierto {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.badge-estado.cerrado {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+.footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-botones, .statsGrid, .cards-servicios, .pasos-section, .fila-doble {
+        flex-direction: column;
+    }
+}
+
+/* pantallas secundarias */
+
+/* alertas */
+.alertaError, .alertaExito {
+    display: none;
+    padding: 10px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.alertaError {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+.alertaExito {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.alertaError.mostrar, .alertaExito.mostrar {
+    display: block;
+}
+
+/* Hover de botones*/
+.btn-primary:hover {
+    background-color: #3a6fae;
+    border-color: #3a6fae;
+}
+
+.btn-secondary:hover {
+    background-color: #e8f0fa;
+}
+
+/* Boton de peligro */
+.btnPeligro {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    color: white;
+}
+
+.btnPeligro:hover {
+    background-color: #b02a37;
+    border-color: #b02a37;
+}
+
+/* Textarea igual a los inputs */
+.campoForm textarea {
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+    font-family: inherit;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    min-height: 80px;
+    resize: vertical;
+}
+
+/* enlace debajo del form */
+.enlaceForm {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+    color: #4C566A;
+}
+
+.enlaceForm a {
+    color: #5E81AC;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.enlaceForm a:hover {
+    text-decoration: underline;
+}
+
+/*Error de un campo especifico (debajo del input) */
+.errorCampo {
+    display: block;
+    color: #721c24;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+/* mis citas */
+.contenidoCitas {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.mensajeSinCitas {
+    text-align: center;
+}
+
+/* Estado "Atendida" (verde = confirmada, rojo = cancelada) */
+.badge-estado.atendida {
+    background-color: #d6e4f5;
+    color: #1f4e85;
+}
+
+/*  Layout del panel de administrador  */
+.panelAdmin {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.panelMenu {
+    width: 200px;
+    flex-shrink: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.panelMenu a {
+    display: block;
+    padding: 10px;
+    border-radius: 6px;
+    color: #5E81AC;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.panelMenu a:hover {
+    background-color: #f2f2f2;
+}
+
+.panelMenu a.activo {
+    background-color: #5E81AC;
+    color: white;
+}
+
+.panelContenido {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+@media (max-width: 768px) {
+    .panelAdmin {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .panelMenu {
+        width: 100%;
+    }
+}
